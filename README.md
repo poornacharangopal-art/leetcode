@@ -469,6 +469,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0063-unique-paths-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/poornacharangopal-art/leetcode/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/poornacharangopal-art/leetcode/tree/master/0072-edit-distance) |
 | [0095-unique-binary-search-trees-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/poornacharangopal-art/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/poornacharangopal-art/leetcode/tree/master/0115-distinct-subsequences) |
@@ -834,6 +835,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0049-group-anagrams](https://github.com/poornacharangopal-art/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/poornacharangopal-art/leetcode/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/poornacharangopal-art/leetcode/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/poornacharangopal-art/leetcode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/poornacharangopal-art/leetcode/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/poornacharangopal-art/leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/poornacharangopal-art/leetcode/tree/master/0093-restore-ip-addresses) |
