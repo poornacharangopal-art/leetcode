@@ -624,6 +624,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0788-rotated-digits](https://github.com/poornacharangopal-art/leetcode/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/poornacharangopal-art/leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0877-stone-game) |
+| [0906-super-palindromes](https://github.com/poornacharangopal-art/leetcode/tree/master/0906-super-palindromes) |
 | [0973-k-closest-points-to-origin](https://github.com/poornacharangopal-art/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1140-stone-game-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/1140-stone-game-ii) |
 | [1227-airplane-seat-assignment-probability](https://github.com/poornacharangopal-art/leetcode/tree/master/1227-airplane-seat-assignment-probability) |
@@ -882,6 +883,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0796-rotate-string](https://github.com/poornacharangopal-art/leetcode/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/poornacharangopal-art/leetcode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/poornacharangopal-art/leetcode/tree/master/0856-score-of-parentheses) |
+| [0906-super-palindromes](https://github.com/poornacharangopal-art/leetcode/tree/master/0906-super-palindromes) |
 | [0916-word-subsets](https://github.com/poornacharangopal-art/leetcode/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornacharangopal-art/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0953-verifying-an-alien-dictionary](https://github.com/poornacharangopal-art/leetcode/tree/master/0953-verifying-an-alien-dictionary) |
@@ -1508,6 +1510,7 @@ MY LEETCODE SOLUTIONS IN C++
 ## Enumeration
 |  |
 | ------- |
+| [0906-super-palindromes](https://github.com/poornacharangopal-art/leetcode/tree/master/0906-super-palindromes) |
 | [2094-finding-3-digit-even-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/poornacharangopal-art/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/poornacharangopal-art/leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
