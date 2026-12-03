@@ -121,6 +121,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0786-k-th-smallest-prime-fraction](https://github.com/poornacharangopal-art/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0813-largest-sum-of-averages](https://github.com/poornacharangopal-art/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0817-linked-list-components](https://github.com/poornacharangopal-art/leetcode/tree/master/0817-linked-list-components) |
+| [0822-card-flipping-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0822-card-flipping-game) |
 | [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0832-flipping-an-image](https://github.com/poornacharangopal-art/leetcode/tree/master/0832-flipping-an-image) |
 | [0848-shifting-letters](https://github.com/poornacharangopal-art/leetcode/tree/master/0848-shifting-letters) |
@@ -715,6 +716,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0659-split-array-into-consecutive-subsequences](https://github.com/poornacharangopal-art/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0771-jewels-and-stones](https://github.com/poornacharangopal-art/leetcode/tree/master/0771-jewels-and-stones) |
 | [0817-linked-list-components](https://github.com/poornacharangopal-art/leetcode/tree/master/0817-linked-list-components) |
+| [0822-card-flipping-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0822-card-flipping-game) |
 | [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0904-fruit-into-baskets](https://github.com/poornacharangopal-art/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0916-word-subsets](https://github.com/poornacharangopal-art/leetcode/tree/master/0916-word-subsets) |
