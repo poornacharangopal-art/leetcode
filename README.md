@@ -121,6 +121,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0786-k-th-smallest-prime-fraction](https://github.com/poornacharangopal-art/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0813-largest-sum-of-averages](https://github.com/poornacharangopal-art/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0817-linked-list-components](https://github.com/poornacharangopal-art/leetcode/tree/master/0817-linked-list-components) |
+| [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0832-flipping-an-image](https://github.com/poornacharangopal-art/leetcode/tree/master/0832-flipping-an-image) |
 | [0848-shifting-letters](https://github.com/poornacharangopal-art/leetcode/tree/master/0848-shifting-letters) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/poornacharangopal-art/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -420,6 +421,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0594-longest-harmonious-subsequence](https://github.com/poornacharangopal-art/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/poornacharangopal-art/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0905-sort-array-by-parity](https://github.com/poornacharangopal-art/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/poornacharangopal-art/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0922-sort-array-by-parity-ii) |
@@ -498,6 +500,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0673-number-of-longest-increasing-subsequence](https://github.com/poornacharangopal-art/leetcode/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0788-rotated-digits](https://github.com/poornacharangopal-art/leetcode/tree/master/0788-rotated-digits) |
 | [0813-largest-sum-of-averages](https://github.com/poornacharangopal-art/leetcode/tree/master/0813-largest-sum-of-averages) |
+| [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/poornacharangopal-art/leetcode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0877-stone-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/1140-stone-game-ii) |
@@ -712,6 +715,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0659-split-array-into-consecutive-subsequences](https://github.com/poornacharangopal-art/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0771-jewels-and-stones](https://github.com/poornacharangopal-art/leetcode/tree/master/0771-jewels-and-stones) |
 | [0817-linked-list-components](https://github.com/poornacharangopal-art/leetcode/tree/master/0817-linked-list-components) |
+| [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0904-fruit-into-baskets](https://github.com/poornacharangopal-art/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0916-word-subsets](https://github.com/poornacharangopal-art/leetcode/tree/master/0916-word-subsets) |
 | [0930-binary-subarrays-with-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0930-binary-subarrays-with-sum) |
