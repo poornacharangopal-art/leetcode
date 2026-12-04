@@ -62,6 +62,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0189-rotate-array](https://github.com/poornacharangopal-art/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/poornacharangopal-art/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/poornacharangopal-art/leetcode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0213-house-robber-ii) |
@@ -604,6 +605,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0150-evaluate-reverse-polish-notation](https://github.com/poornacharangopal-art/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/poornacharangopal-art/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 | [0227-basic-calculator-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0268-missing-number) |
@@ -1523,6 +1525,7 @@ MY LEETCODE SOLUTIONS IN C++
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 | [0906-super-palindromes](https://github.com/poornacharangopal-art/leetcode/tree/master/0906-super-palindromes) |
 | [2094-finding-3-digit-even-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/poornacharangopal-art/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -1612,6 +1615,7 @@ MY LEETCODE SOLUTIONS IN C++
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/poornacharangopal-art/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [2413-smallest-even-multiple](https://github.com/poornacharangopal-art/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2601-prime-subtraction-operation](https://github.com/poornacharangopal-art/leetcode/tree/master/2601-prime-subtraction-operation) |
@@ -1858,6 +1862,7 @@ MY LEETCODE SOLUTIONS IN C++
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 | [3115-maximum-prime-difference](https://github.com/poornacharangopal-art/leetcode/tree/master/3115-maximum-prime-difference) |
 ## Minimum Spanning Tree
 |  |
@@ -1883,4 +1888,12 @@ MY LEETCODE SOLUTIONS IN C++
 |  |
 | ------- |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/poornacharangopal-art/leetcode/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/poornacharangopal-art/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
