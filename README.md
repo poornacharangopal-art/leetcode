@@ -94,6 +94,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/poornacharangopal-art/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/poornacharangopal-art/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/poornacharangopal-art/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/poornacharangopal-art/leetcode/tree/master/0496-next-greater-element-i) |
@@ -499,6 +500,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0392-is-subsequence](https://github.com/poornacharangopal-art/leetcode/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/poornacharangopal-art/leetcode/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/poornacharangopal-art/leetcode/tree/master/0413-arithmetic-slices) |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0518-coin-change-ii) |
@@ -624,6 +626,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0445-add-two-numbers-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/poornacharangopal-art/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0509-fibonacci-number) |
 | [0593-valid-square](https://github.com/poornacharangopal-art/leetcode/tree/master/0593-valid-square) |
@@ -1057,6 +1060,7 @@ MY LEETCODE SOLUTIONS IN C++
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/1140-stone-game-ii) |
 | [1927-sum-game](https://github.com/poornacharangopal-art/leetcode/tree/master/1927-sum-game) |
@@ -1076,6 +1080,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0326-power-of-three](https://github.com/poornacharangopal-art/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/poornacharangopal-art/leetcode/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/poornacharangopal-art/leetcode/tree/master/0394-decode-string) |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/poornacharangopal-art/leetcode/tree/master/0509-fibonacci-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -1727,10 +1732,12 @@ MY LEETCODE SOLUTIONS IN C++
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [1140-stone-game-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/1140-stone-game-ii) |
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/poornacharangopal-art/leetcode/tree/master/0486-predict-the-winner) |
 | [1140-stone-game-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/1140-stone-game-ii) |
 ## Bracket Sequences
 |  |
