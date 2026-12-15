@@ -1737,6 +1737,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/poornacharangopal-art/leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/poornacharangopal-art/leetcode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/poornacharangopal-art/leetcode/tree/master/0584-find-customer-referee) |
+| [0596-classes-with-at-least-5-students](https://github.com/poornacharangopal-art/leetcode/tree/master/0596-classes-with-at-least-5-students) |
 | [0608-tree-node](https://github.com/poornacharangopal-art/leetcode/tree/master/0608-tree-node) |
 | [0620-not-boring-movies](https://github.com/poornacharangopal-art/leetcode/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/poornacharangopal-art/leetcode/tree/master/0626-exchange-seats) |
