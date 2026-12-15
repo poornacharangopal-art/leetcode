@@ -6,5 +6,4 @@ FROM(
     GROUP BY class
     HAVING COUNT(student)>=5
 )AS t
-ORDER BY total DESC
-LIMIT 1;
+ORDER BY total DESC;
