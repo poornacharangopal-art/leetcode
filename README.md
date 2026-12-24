@@ -246,6 +246,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [3127-make-a-square-with-the-same-color](https://github.com/poornacharangopal-art/leetcode/tree/master/3127-make-a-square-with-the-same-color) |
 | [3128-right-triangles](https://github.com/poornacharangopal-art/leetcode/tree/master/3128-right-triangles) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/poornacharangopal-art/leetcode/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/poornacharangopal-art/leetcode/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/poornacharangopal-art/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3248-snake-in-matrix](https://github.com/poornacharangopal-art/leetcode/tree/master/3248-snake-in-matrix) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -1072,6 +1073,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/poornacharangopal-art/leetcode/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2965-find-missing-and-repeated-values](https://github.com/poornacharangopal-art/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3127-make-a-square-with-the-same-color](https://github.com/poornacharangopal-art/leetcode/tree/master/3127-make-a-square-with-the-same-color) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/poornacharangopal-art/leetcode/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 | [3546-equal-sum-grid-partition-i](https://github.com/poornacharangopal-art/leetcode/tree/master/3546-equal-sum-grid-partition-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/poornacharangopal-art/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3643-flip-square-submatrix-vertically](https://github.com/poornacharangopal-art/leetcode/tree/master/3643-flip-square-submatrix-vertically) |
