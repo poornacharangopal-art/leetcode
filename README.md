@@ -706,6 +706,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [3871-count-commas-in-range-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/poornacharangopal-art/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/poornacharangopal-art/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/poornacharangopal-art/leetcode/tree/master/3894-traffic-signal-color) |
 | [3932-count-k-th-roots-in-a-range](https://github.com/poornacharangopal-art/leetcode/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3945-digit-frequency-score](https://github.com/poornacharangopal-art/leetcode/tree/master/3945-digit-frequency-score) |
 ## Hash Table
@@ -995,6 +996,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [3838-weighted-word-mapping](https://github.com/poornacharangopal-art/leetcode/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/poornacharangopal-art/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/poornacharangopal-art/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/poornacharangopal-art/leetcode/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/poornacharangopal-art/leetcode/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/poornacharangopal-art/leetcode/tree/master/3941-password-strength) |
 ## Bucket Sort
@@ -1222,6 +1224,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [3775-reverse-words-with-same-vowel-count](https://github.com/poornacharangopal-art/leetcode/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3838-weighted-word-mapping](https://github.com/poornacharangopal-art/leetcode/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/poornacharangopal-art/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/poornacharangopal-art/leetcode/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
