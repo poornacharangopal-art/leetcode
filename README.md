@@ -759,6 +759,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0822-card-flipping-game](https://github.com/poornacharangopal-art/leetcode/tree/master/0822-card-flipping-game) |
 | [0823-binary-trees-with-factors](https://github.com/poornacharangopal-art/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/poornacharangopal-art/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0895-maximum-frequency-stack](https://github.com/poornacharangopal-art/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/poornacharangopal-art/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0916-word-subsets](https://github.com/poornacharangopal-art/leetcode/tree/master/0916-word-subsets) |
 | [0930-binary-subarrays-with-sum](https://github.com/poornacharangopal-art/leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -1157,6 +1158,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0735-asteroid-collision](https://github.com/poornacharangopal-art/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/poornacharangopal-art/leetcode/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/poornacharangopal-art/leetcode/tree/master/0856-score-of-parentheses) |
+| [0895-maximum-frequency-stack](https://github.com/poornacharangopal-art/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/poornacharangopal-art/leetcode/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornacharangopal-art/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/poornacharangopal-art/leetcode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -1633,6 +1635,7 @@ MY LEETCODE SOLUTIONS IN C++
 ## Ordered Set
 |  |
 | ------- |
+| [0895-maximum-frequency-stack](https://github.com/poornacharangopal-art/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/poornacharangopal-art/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/poornacharangopal-art/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Queue
@@ -1658,6 +1661,7 @@ MY LEETCODE SOLUTIONS IN C++
 | [0380-insert-delete-getrandom-o1](https://github.com/poornacharangopal-art/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0641-design-circular-deque](https://github.com/poornacharangopal-art/leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/poornacharangopal-art/leetcode/tree/master/0707-design-linked-list) |
+| [0895-maximum-frequency-stack](https://github.com/poornacharangopal-art/leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/poornacharangopal-art/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/poornacharangopal-art/leetcode/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/poornacharangopal-art/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
